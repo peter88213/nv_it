@@ -3,8 +3,8 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: 5.68.0\n"
-"POT-Creation-Date: 2026-11-18 08:42:30\n"
+"Project-Id-Version: 5.69.0\n"
+"POT-Creation-Date: 2026-11-29 19:56:44\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language: LANGUAGE\n"
@@ -77,6 +77,9 @@ msgstr ""
 msgid "Add parent"
 msgstr ""
 
+msgid "Add selected color"
+msgstr ""
+
 msgid "Aka"
 msgstr ""
 
@@ -120,6 +123,9 @@ msgid "Auto numbering"
 msgstr ""
 
 msgid "Back"
+msgstr ""
+
+msgid "Background"
 msgstr ""
 
 msgid "Backup directory"
@@ -332,6 +338,9 @@ msgstr ""
 msgid "Color"
 msgstr ""
 
+msgid "Color chooser"
+msgstr ""
+
 msgid "Coloring mode"
 msgstr ""
 
@@ -390,6 +399,9 @@ msgid "Cross references (export only)"
 msgstr ""
 
 msgid "Ctrl"
+msgstr ""
+
+msgid "Custom palette"
 msgstr ""
 
 msgid "Cut"
@@ -453,6 +465,9 @@ msgid "Discard changes and load the \".bak\" file?"
 msgstr ""
 
 msgid "Discard changes and reload the project?"
+msgstr ""
+
+msgid "Discard document?"
 msgstr ""
 
 msgid "Discard documents only if the project structure is modified"
@@ -635,6 +650,9 @@ msgstr ""
 msgid "Final manuscript document (export only)"
 msgstr ""
 
+msgid "Foreground"
+msgstr ""
+
 msgid "Forward"
 msgstr ""
 
@@ -642,6 +660,9 @@ msgid "Full name"
 msgstr ""
 
 msgid "Generate"
+msgstr ""
+
+msgid "GitHub repository"
 msgstr ""
 
 msgid "Go to"
@@ -944,6 +965,9 @@ msgstr ""
 msgid "No plot lines found"
 msgstr ""
 
+msgid "No predefined palette"
+msgstr ""
+
 msgid "No project notes found"
 msgstr ""
 
@@ -1233,6 +1257,9 @@ msgid "Remove location from the list?"
 msgstr ""
 
 msgid "Remove plot line from the list?"
+msgstr ""
+
+msgid "Remove selected color"
 msgstr ""
 
 msgid "Remove this chapter, keep sections"
@@ -1701,6 +1728,9 @@ msgid "h"
 msgstr ""
 
 msgid "hh:mm"
+msgstr ""
+
+msgid "https://peter88213.github.io/novelibre-en/"
 msgstr ""
 
 msgid "https://peter88213.github.io/nvhelp-en"

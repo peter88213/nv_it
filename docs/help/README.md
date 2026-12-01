@@ -50,6 +50,7 @@ provides further detailed instructions in English.
 - [Aiuto menu](help_menu.md)
 - [Tree view context menu](tree_context_menu.md)
 - [The toolbar](toolbar.md)
+- [The color chooser dialog](color_palette.md)
 
 
 ## Properties reference
@@ -88,4 +89,4 @@ provides further detailed instructions in English.
 [English manual](https://peter88213.github.io/nvhelp-en/)
 
 
-Copyright (c) 2025 Peter Triesberger. All rights reserved.
+Copyright (c) 2024 Peter Triesberger. All rights reserved.

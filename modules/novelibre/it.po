@@ -3,9 +3,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: 5.68.0\n"
-"POT-Creation-Date: 2026-11-18 08:42:30\n"
-"PO-Revision-Date: 2026-11-18 17:51:15\n"
+"Project-Id-Version: 5.69.0\n"
+"POT-Creation-Date: 2026-11-29 19:56:44\n"
+"PO-Revision-Date: 2026-12-01 13:10:20\n"
 "Last-Translator: Albano Battistella <albanobattistella@gmail.com>\n"
 "Language: it\n"
 "MIME-Version: 1.0\n"
@@ -71,6 +71,9 @@ msgstr "Aggiungi sezioni multiple..."
 msgid "Add parent"
 msgstr "Aggiungi genitore"
 
+msgid "Add selected color"
+msgstr ""
+
 msgid "Aka"
 msgstr "Aka"
 
@@ -115,6 +118,9 @@ msgstr "Numerazione automatica"
 
 msgid "Back"
 msgstr "Indietro"
+
+msgid "Background"
+msgstr ""
 
 msgid "Backup directory"
 msgstr "Cartella di backup"
@@ -326,6 +332,9 @@ msgstr "Comprimi selezionati"
 msgid "Color"
 msgstr "Colore"
 
+msgid "Color chooser"
+msgstr ""
+
 msgid "Coloring mode"
 msgstr "Modalità colorazione"
 
@@ -385,6 +394,9 @@ msgstr "Riferimenti incrociati (solo esportazione)"
 
 msgid "Ctrl"
 msgstr "Ctrl"
+
+msgid "Custom palette"
+msgstr ""
 
 msgid "Cut"
 msgstr "Taglia"
@@ -448,6 +460,9 @@ msgstr "Scartare le modifiche e caricare il file \".bak\"?"
 
 msgid "Discard changes and reload the project?"
 msgstr "Scartare le modifiche e ricaricare il progetto?"
+
+msgid "Discard document?"
+msgstr ""
 
 msgid "Discard documents only if the project structure is modified"
 msgstr ""
@@ -629,6 +644,9 @@ msgstr "File scritto"
 msgid "Final manuscript document (export only)"
 msgstr "Documento manoscritto finale (solo esportazione)"
 
+msgid "Foreground"
+msgstr ""
+
 msgid "Forward"
 msgstr "Avanti"
 
@@ -637,6 +655,9 @@ msgstr "Nome completo"
 
 msgid "Generate"
 msgstr "Genera"
+
+msgid "GitHub repository"
+msgstr ""
 
 msgid "Go to"
 msgstr "Vai a"
@@ -938,6 +959,9 @@ msgstr "Nessun progetto novelibre da scrivere"
 msgid "No plot lines found"
 msgstr "Nessuna linea narrativa trovata"
 
+msgid "No predefined palette"
+msgstr ""
+
 msgid "No project notes found"
 msgstr "Nessuna nota di progetto trovata"
 
@@ -1228,6 +1252,9 @@ msgstr "Rimuovere il luogo dalla lista?"
 
 msgid "Remove plot line from the list?"
 msgstr "Rimuovere la linea narrativa dalla lista?"
+
+msgid "Remove selected color"
+msgstr ""
 
 msgid "Remove this chapter, keep sections"
 msgstr "Rimuovi questo capitolo, mantieni le sezioni"
@@ -1702,6 +1729,9 @@ msgstr "h"
 
 msgid "hh:mm"
 msgstr "oo:mm"
+
+msgid "https://peter88213.github.io/novelibre-en/"
+msgstr ""
 
 msgid "https://peter88213.github.io/nvhelp-en"
 msgstr "https://peter88213.github.io/nv_it/help/"
