@@ -143,7 +143,7 @@
 -   `Ctrl`-`Maiusc`-`Y` changes the case of the selected text to
     lowercase.
 -   `Ctrl`-`Maiusc`-`C` capitalizes every word in the selection.
--   `Ctrl`-`Maiusc`-`S` toggles the case of each character in the
+-   `Ctrl`-`Maiusc`-`Z` toggles the case of each character in the
     selection.
 
 ## Undo/Redo
