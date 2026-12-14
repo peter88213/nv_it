@@ -56,6 +56,18 @@ to a value between 20 and 80 characters per line.
 
 ---
 
+## ${Line height}
+
+You can set a value between single line and double line.
+
+---
+
+## ${Paragraph spacing} (lines)
+
+You can set a value between zero and one line.
+
+---
+
 ## ${Username}
 
 Here you can enter the name that will be assigned to new comments you create 
