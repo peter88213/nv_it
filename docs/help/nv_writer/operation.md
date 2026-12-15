@@ -98,6 +98,14 @@
     words and also extend the selection.
 -   `Up` and `Down` move the cursor one line up or down and clear any
     selection in the text.
+-   `Ctrl`-`Up` moves the cursor to the beginning of the previous paragraph
+    following a blank line and clears any selection.
+-   `Ctrl`-`Maiusc`-`Up` moves the cursor to the beginning of the previous 
+    paragraph following a blank line and also extends the selection to that point.
+-   `Ctrl`-`Down` moves the cursor to the beginning of the next paragraph
+    following a blank line and clears any selection.
+-   `Ctrl`-`Maiusc`-`Down` moves the cursor to the beginning of the next 
+    paragraph following a blank line and also extends the selection to that point.
 -   If `Up` or `Down` is typed with `Maiusc` down, then the cursor moves
     and the selection is extended to include the new characters.
 -   `PgSu` and `PgGiù` move the cursor forward or backwards by one
@@ -108,18 +116,18 @@
     selection.
 -   `Maiusc`-`Home` moves the cursor to the beginning of the line and
     also extends the selection to that point.
--   `Ctrl`-`Home` and `Ctrl`-`Up` move the cursor to the beginning of
-    the text and clear any selection.
--   `Ctrl`-`Maiusc`-`Home` and `Ctrl`-`Maiusc`-`Up` move the cursor to the
-    beginning of the text and also extend the selection to that point.
+-   `Ctrl`-`Home` moves the cursor to the beginning of the text 
+    and clears any selection.
+-   `Ctrl`-`Maiusc`-`Home` moves the cursor to the beginning of the text 
+    and also extend the selection to that point.
 -   `End` moves the cursor to the end of the line and clears any
     selection.
 -   `Maiusc`-`End` moves the cursor to the end of the line and extends
     the selection to that point.
--   `Ctrl`-`End` and `Ctrl`-`Down` move the cursor to the end of the
-    text and clear any selection.
--   `Ctrl`-`Maiusc`-`End` and `Ctrl`-`Maiusc`-`Down` move the cursor to
-    the end of the text and extend the selection to that point.
+-   `Ctrl`-`End` moves the cursor to the end of the text 
+    and clears any selection.
+-   `Ctrl`-`Maiusc`-`End` moves the cursor to the end of the text 
+    and extends the selection to that point.
 
 ## Modify text
 
